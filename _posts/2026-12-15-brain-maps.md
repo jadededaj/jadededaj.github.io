@@ -5,7 +5,7 @@ date: 2026-12-15
 categories: "DearDiary"
 ---
 
-# Neurosynth
+### Neurosynth
 
 <div class="chip-container">
   <button type="button" class="chip" style="cursor:pointer"
@@ -18,7 +18,7 @@ categories: "DearDiary"
 src="https://www.neurosynth.org/studies/" 
 width="100%" height="580" style="border:0;display:block;margin-top:1em;border-radius:12px" loading="lazy" allowfullscreen></iframe>
 
-# Cortex Map by Amy Sterling
+### Cortex Map by Amy Sterling
 
 <div class="chip-container">
   <button type="button" class="chip" style="cursor:pointer"
@@ -30,7 +30,7 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 <iframe title="Cortex Map Sensorimotor Map" src="https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&amp;hemi=L&amp;conn=1" 
 width="100%" height="580" style="border:0;display:block;margin-top:1em;border-radius:12px" loading="lazy" allowfullscreen></iframe>
 
-# Allen Human Brain Atlas
+### Allen Human Brain Atlas
 
 <div class="chip-container">
   <button type="button" class="chip" style="cursor:pointer"
@@ -49,7 +49,7 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
   allowfullscreen>
 </iframe>
 
-# NeuroQuery
+### NeuroQuery
 
 <form action="https://neuroquery.org/query"
       method="get" target="_blank" rel="noopener"
@@ -76,7 +76,7 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 </form>
 
-# BrainFacts 3D Brain
+### BrainFacts 3D Brain
 
 <div class="chip-container">
   <button type="button" class="chip" style="cursor:pointer"
