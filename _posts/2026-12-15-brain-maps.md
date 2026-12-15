@@ -30,6 +30,25 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 <iframe title="Cortex Map Sensorimotor Map" src="https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&amp;hemi=L&amp;conn=1" 
 width="100%" height="580" style="border:0;display:block;margin-top:1em;border-radius:12px" loading="lazy" allowfullscreen></iframe>
 
+# Allen Human Brain Atlas
+
+<div class="chip-container">
+  <button type="button" class="chip" style="cursor:pointer"
+          onclick="window.open('https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&plate=112360861&structure=10228&x=41666.692708333336&y=48957.532552083336&zoom=-7&resolution=206.60&z=3', '_blank', 'noopener,noreferrer')">
+    Explore ↗
+  </button>
+</div>
+
+<iframe
+  title="Allen Human Brain Atlas"
+  src="https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&amp;plate=112360861&amp;structure=10228&amp;x=41666.692708333336&amp;y=48957.532552083336&amp;zoom=-7&amp;resolution=206.60&amp;z=3"
+  width="100%"
+  height="680"
+  style="border:0;display:block;margin-top:1em;border-radius:12px;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
 # NeuroQuery
 
 <form action="https://neuroquery.org/query"
@@ -56,25 +75,6 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 </button>
 
 </form>
-
-# Allen Human Brain Atlas
-
-<div class="chip-container">
-  <button type="button" class="chip" style="cursor:pointer"
-          onclick="window.open('https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&plate=112360861&structure=10228&x=41666.692708333336&y=48957.532552083336&zoom=-7&resolution=206.60&z=3', '_blank', 'noopener,noreferrer')">
-    Explore ↗
-  </button>
-</div>
-
-<iframe
-  title="Allen Human Brain Atlas"
-  src="https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&amp;plate=112360861&amp;structure=10228&amp;x=41666.692708333336&amp;y=48957.532552083336&amp;zoom=-7&amp;resolution=206.60&amp;z=3"
-  width="100%"
-  height="680"
-  style="border:0;display:block;margin-top:1em;border-radius:12px;"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
 
 # BrainFacts 3D Brain
 
