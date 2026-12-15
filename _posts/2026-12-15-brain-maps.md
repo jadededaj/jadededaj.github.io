@@ -7,7 +7,8 @@ categories: "DearDiary"
 
 ### Neurosynth
 
-<div class="chip-container">
+<div style="display:flex;align-items:center;gap:12px;">
+  <h2 style="margin:0;">Neurosynth</h2>
   <button type="button" class="chip" style="cursor:pointer"
           onclick="window.open('https://www.neurosynth.org/studies/', '_blank', 'noopener,noreferrer')">
     Explore ↗
