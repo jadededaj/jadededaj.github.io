@@ -32,6 +32,8 @@ categories: "DearDiary"
   cursor: pointer;
   flex-shrink: 0;
   white-space: nowrap;
+  position: relative;
+  top: 3px;
 }
 
 .brain-frame {
@@ -121,24 +123,32 @@ categories: "DearDiary"
 
 <!-- NeuroQuery -->
 
-<div class="brain-header">
-  <h3>NeuroQuery</h3>
-  <form class="brain-search"
-        action="https://neuroquery.org/query"
-        method="get"
-        target="_blank"
-        rel="noopener noreferrer">
-    <input type="text"
-           name="text"
-           value="language disorder"
-           aria-label="NeuroQuery search"
-           placeholder="e.g. working memory, autism, language..."
-           required>
-    <button type="submit" class="chip">
-      Explore ↗
-    </button>
-  </form>
-</div>
+### NeuroQuery
+
+<form action="https://neuroquery.org/query"
+      method="get" target="_blank" rel="noopener noreferrer"
+      style="display:flex;align-items:center;gap:10px;margin:16px 0;flex-wrap:wrap;">
+
+  <input type="text"
+         name="text"
+         value="language disorder"
+         aria-label="NeuroQuery search"
+         placeholder="e.g. working memory, autism, language..."
+         required
+         style="padding:.25rem .875rem;
+                font-family:'DM Sans',sans-serif;
+                font-size:.75rem;
+                font-weight:500;
+                border:1px solid var(--accent);
+                border-radius:0;
+                background:transparent;
+                color:var(--text-primary);">
+
+  <button type="submit" class="chip" style="cursor:pointer">
+    Explore ↗
+  </button>
+
+</form>
 
 <!-- BrainFacts -->
 
