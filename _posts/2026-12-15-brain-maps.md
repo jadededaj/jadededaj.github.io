@@ -8,10 +8,10 @@ categories: "DearDiary"
 # Neurosynth
 
 <div class="chip-container">
-  <a href="https://www.neurosynth.org/studies/"
-     target="_blank" rel="noopener noreferrer" class="chip">
+  <button type="button" class="chip" style="cursor:pointer"
+          onclick="window.open('https://www.neurosynth.org/studies/', '_blank', 'noopener,noreferrer')">
     Explore ↗
-  </a>
+  </button>
 </div>
 
 <iframe title="Neurosynth" 
@@ -21,10 +21,10 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 # Cortex Map by Amy Sterling
 
 <div class="chip-container">
-  <a href="https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&hemi=L&conn=1"
-     target="_blank" rel="noopener noreferrer" class="chip">
+  <button type="button" class="chip" style="cursor:pointer"
+          onclick="window.open('https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&hemi=L&conn=1', '_blank', 'noopener,noreferrer')">
     Explore ↗
-  </a>
+  </button>
 </div>
 
 <iframe title="Cortex Map Sensorimotor Map" src="https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&amp;hemi=L&amp;conn=1" 
@@ -60,10 +60,10 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 # Allen Human Brain Atlas
 
 <div class="chip-container">
-  <a href="https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&plate=112360861&structure=10228&x=41666.692708333336&y=48957.532552083336&zoom=-7&resolution=206.60&z=3"
-     target="_blank" rel="noopener noreferrer" class="chip">
+  <button type="button" class="chip" style="cursor:pointer"
+          onclick="window.open('https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&plate=112360861&structure=10228&x=41666.692708333336&y=48957.532552083336&zoom=-7&resolution=206.60&z=3', '_blank', 'noopener,noreferrer')">
     Explore ↗
-  </a>
+  </button>
 </div>
 
 <iframe
@@ -79,8 +79,8 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 # BrainFacts 3D Brain
 
 <div class="chip-container">
-  <a href="https://www.brainfacts.org/3d-brain#intro=false&focus=Brain-corpus_callosum&zoom=false"
-     target="_blank" rel="noopener noreferrer" class="chip">
+  <button type="button" class="chip" style="cursor:pointer"
+          onclick="window.open('https://www.brainfacts.org/3d-brain#intro=false&focus=Brain-corpus_callosum&zoom=false', '_blank', 'noopener,noreferrer')">
     Explore ↗
-  </a>
+  </button>
 </div>
