@@ -5,8 +5,6 @@ date: 2026-12-15
 categories: "DearDiary"
 ---
 
-### Neurosynth
-
 <div style="display:flex;align-items:center;gap:12px;">
   <h2 style="margin:0;">Neurosynth</h2>
   <button type="button" class="chip" style="cursor:pointer"
@@ -21,7 +19,8 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 ### Cortex Map by Amy Sterling
 
-<div class="chip-container">
+<div style="display:flex;align-items:center;gap:12px;">
+  <h2 style="margin:0;">Sensorimotor Map</h2>
   <button type="button" class="chip" style="cursor:pointer"
           onclick="window.open('https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&hemi=L&conn=1', '_blank', 'noopener,noreferrer')">
     Explore ↗
@@ -33,7 +32,8 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 ### Allen Human Brain Atlas
 
-<div class="chip-container">
+<div style="display:flex;align-items:center;gap:12px;">
+  <h2 style="margin:0;">Allen Brain Atlas</h2>
   <button type="button" class="chip" style="cursor:pointer"
           onclick="window.open('https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&plate=112360861&structure=10228&x=41666.692708333336&y=48957.532552083336&zoom=-7&resolution=206.60&z=3', '_blank', 'noopener,noreferrer')">
     Explore ↗
@@ -79,7 +79,8 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 ### BrainFacts 3D Brain
 
-<div class="chip-container">
+<div style="display:flex;align-items:center;gap:12px;">
+  <h2 style="margin:0;">BrainFacts 3D Brain</h2>
   <button type="button" class="chip" style="cursor:pointer"
           onclick="window.open('https://www.brainfacts.org/3d-brain#intro=false&focus=Brain-corpus_callosum&zoom=false', '_blank', 'noopener,noreferrer')">
     Explore ↗
