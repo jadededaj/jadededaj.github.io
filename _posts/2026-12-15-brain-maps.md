@@ -78,9 +78,10 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 # BrainFacts 3D Brain
 
-<div class="chip-container">
+<h2 style="display:flex;align-items:center;gap:12px;">
+  BrainFacts 3D Brain
   <a href="https://www.brainfacts.org/3d-brain#intro=false&focus=Brain-corpus_callosum&zoom=false"
      target="_blank" rel="noopener noreferrer" class="chip">
     Explore ↗
   </a>
-</div>
+</h2>
