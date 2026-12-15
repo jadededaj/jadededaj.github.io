@@ -33,7 +33,7 @@ categories: "DearDiary"
   flex-shrink: 0;
   white-space: nowrap;
   position: relative;
-  top: 5px;
+  top: 7px;
 }
 
 .brain-frame {
