@@ -41,6 +41,18 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 </form>
 
+# Allen Human Brain Atlas
+
+<iframe
+  title="Allen Human Brain Atlas"
+  src="https://atlas.brain-map.org/atlas?atlas=265297126#atlas=265297126&amp;plate=112360861&amp;structure=10228&amp;x=41666.692708333336&amp;y=48957.532552083336&amp;zoom=-7&amp;resolution=206.60&amp;z=3"
+  width="100%"
+  height="680"
+  style="border:0;display:block;margin-top:1em;border-radius:12px;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
 # BrainFacts 3D Brain
 
 <a href="https://www.brainfacts.org"
