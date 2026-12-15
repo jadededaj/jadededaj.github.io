@@ -1,11 +1,17 @@
 ---
 layout: post
-title: "Interactive Brain Map."
+title: "Interactive Brain Maps."
 date: 2026-12-15
 categories: "DearDiary"
 ---
 
-# Amy Sterling Cortex Map
+# Neurosynth
+
+<iframe title="Neurosynth" 
+src="https://www.neurosynth.org/studies/" 
+width="100%" height="580" style="border:0;display:block;margin-top:1em;border-radius:12px" loading="lazy" allowfullscreen></iframe>
+
+# Cortex Map by Amy Sterling
 
 <iframe title="Cortex Map Sensorimotor Map" src="https://amyleesterling.github.io/human-brain/somatotopy.html?area=4&amp;hemi=L&amp;conn=1" 
 width="100%" height="580" style="border:0;display:block;margin-top:1em;border-radius:12px" loading="lazy" allowfullscreen></iframe>
@@ -35,18 +41,12 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 </form>
 
-# Neurosynth
-
-<iframe title="Neurosynth" 
-src="https://www.neurosynth.org/studies/" 
-width="100%" height="580" style="border:0;display:block;margin-top:1em;border-radius:12px" loading="lazy" allowfullscreen></iframe>
-
 # BrainFacts 3D Brain
 
-<a href="https://www.brainfacts.org/3d-brain#intro=false&focus=Brain-corpus_callosum&zoom=false"
+<a href="https://www.brainfacts.org"
    target="_blank" rel="noopener noreferrer"
    style="display:inline-block;padding:12px 22px;
           background:#2563eb;color:white;
           border-radius:8px;text-decoration:none;">
-  Explore the 3D Brain ↗
+  Explore Brain Maps ↗
 </a>
