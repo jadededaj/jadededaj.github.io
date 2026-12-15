@@ -32,12 +32,9 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
                 border:1px solid #ccc;border-radius:8px;
                 font-size:16px;">
 
-  <button type="submit"
-          style="padding:12px 22px;background:#2563eb;
-                 color:white;border:none;border-radius:8px;
-                 font-size:16px;cursor:pointer;">
-    Explore Brain Maps ↗
-  </button>
+<button type="submit" class="chip" style="cursor:pointer">
+  Explore Brain Maps
+</button>
 
 </form>
 
@@ -55,10 +52,8 @@ width="100%" height="580" style="border:0;display:block;margin-top:1em;border-ra
 
 # BrainFacts 3D Brain
 
-<a href="https://www.brainfacts.org"
+<a href="https://www.brainfacts.org/3d-brain#intro=false&focus=Brain-corpus_callosum&zoom=false"
    target="_blank" rel="noopener noreferrer"
-   style="display:inline-block;padding:12px 22px;
-          background:#2563eb;color:white;
-          border-radius:8px;text-decoration:none;">
+   class="chip">
   Explore Brain Maps ↗
 </a>
